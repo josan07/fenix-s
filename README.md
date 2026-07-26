@@ -1,35 +1,35 @@
 # Fénix S
 
-Extensão de browser que dá uma nova cara ao [Fénix](https://fenix.tecnico.ulisboa.pt/) do Técnico, sem tocar no conteúdo das páginas. Todo o conteúdo original mantém-se intacto, só a "moldura" à volta (sidebar, topo e rodapé) é substituída.
+Extensão de navegador que altera a interface gráfica do Fénix (Instituto Superior Técnico). Não altera os dados nem os conteúdos das páginas, apenas modifica a barra lateral, o cabeçalho e o rodapé.
 
-> ⚠️ Todo o código foi gerado por LLMs (Claude Sonnet 5). Usa por tua conta e risco e reporta bugs nas Issues.
+⚠️ Todo o código foi gerado por inteligência artificial. O uso é da inteira responsabilidade do utilizador. Reporte problemas na secção "Issues".
 
-## O que faz
+## Funcionalidades
 
-- **Modo dark/light**, com o tema a ser guardado nas preferências do browser.
-- **Sidebar colapsável** com acesso rápido às páginas mais usadas do Fénix.
-- **Mapa do Fénix** no rodapé, para navegar rapidamente entre as várias secções do portal.
-- **Interface unificada**: o mesmo aspeto visual aplica-se à generalidade das páginas do portal e das páginas de cadeiras, em vez de cada uma ter o seu próprio estilo (muitas vezes datado).
+- Modo escuro e claro de acordo com definições do sistema
+- Barra lateral recolhível com atalhos para as ligações mais utilizadas
+- Mapa completo do portal Fénix facilmente acessível no rodapé
+- Visual uniformizado nas páginas do portal e das páginas das cadeiras
 
 ## Instalação
 
-### Chrome / Edge / Brave (e outros baseados em Chromium)
+### Chromium (Chrome, Edge, Brave, etc.)
 
-1. Faz download ou clone deste repositório.
-2. Abre `chrome://extensions`.
-3. Ativa o **"Modo de programador"** (canto superior direito).
-4. Clica em **"Carregar expandida"** e seleciona a pasta do repositório.
-5. Pronto — entra no Fénix e a nova interface deve aparecer automaticamente.
+1. Descarregue ou clone este repositório.
+2. Abra `chrome://extensions` no navegador.
+3. Ative a opção **Modo de programador** / **Developer mode** (canto superior direito).
+4. Clique em **Carregar expandida** / **Load unpacked** e selecione a pasta do repositório.
+5. Abra o Fénix.
 
 ### Firefox
 
-1. Faz download ou clone deste repositório.
-2. Abre `about:debugging#/runtime/this-firefox`.
-3. Clica em **"Carregar extensão temporária"** e seleciona o ficheiro `manifest.json` dentro da pasta do repositório.
-4. Pronto — entra no Fénix e a nova interface deve aparecer automaticamente.
+1. Descarregue ou clone este repositório.
+2. Abra `about:debugging#/runtime/this-firefox` no navegador.
+3. Clique em **Carregar extensão temporária** / **Load Temporary Add-on** e selecione o ficheiro `manifest.json`.
+4. Abra o Fénix.
 
-> Nota: no Firefox esta instalação é **temporária** (desaparece ao fechar o browser), a não ser que a extensão seja instalada a partir de um `.xpi` assinado pela Mozilla.
+Nota: No Firefox a instalação é temporária e apaga-se ao fechar o navegador.
 
 ## Aviso
 
-Isto não é um produto oficial do Técnico/Fénix. É uma extensão de terceiros que altera apenas a aparência local no teu browser.
+Este projeto não tem ligação oficial ao Instituto Superior Técnico nem ao Fénix.
