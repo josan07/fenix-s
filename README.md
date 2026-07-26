@@ -1,8 +1,8 @@
 # Fénix S
 
-Extensão de navegador que altera a interface gráfica do Fénix (Instituto Superior Técnico). Não altera os dados nem os conteúdos das páginas, apenas modifica a barra lateral, o cabeçalho e o rodapé.
+Extensão de navegador que altera a interface do Fénix (Instituto Superior Técnico).
 
-⚠️ Todo o código foi gerado por inteligência artificial. O uso é da inteira responsabilidade do utilizador. Reporte problemas na secção "Issues".
+⚠️ Todo o código foi gerado por LLMs, nomeadamente Sonnet 5 (Anthropic). O uso é da inteira responsabilidade do utilizador. Zero afiliação oficial ao IST. Reporte problemas na secção "Issues".
 
 ## Funcionalidades
 
@@ -30,6 +30,3 @@ Extensão de navegador que altera a interface gráfica do Fénix (Instituto Supe
 
 Nota: No Firefox a instalação é temporária e apaga-se ao fechar o navegador.
 
-## Aviso
-
-Este projeto não tem ligação oficial ao Instituto Superior Técnico nem ao Fénix.
