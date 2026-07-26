@@ -13,7 +13,7 @@ Extensão de navegador que altera a interface do Fénix (Instituto Superior Téc
 
 ## Instalação
 
-### Chromium (Chrome, Edge, Brave, etc.)
+### Chromium (Chrome, Edge, Brave, Opera, Vivaldi, Arc)
 
 1. Descarregue ou clone este repositório.
 2. Abra `chrome://extensions` no navegador.
